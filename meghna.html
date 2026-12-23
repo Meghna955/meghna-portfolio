@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meghna Shendge | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fb;--ink:#17163a;--soft:#53527a;--accent:#4b32c3;--mark:#ffd45c;--line:#cdd0e6;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121130;--ink:#eeedff;--soft:#b3b1d9;--accent:#a897ff;--mark:#8a6a00;--line:#34325e;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.wrap{max-width:880px;margin:auto;padding:0 1.25rem}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-top:1.25rem;justify-content:flex-end}
+header{padding:4rem 0 5rem}
+h1{font-size:clamp(3.2rem,13vw,7.5rem);line-height:.95;letter-spacing:-.03em}
+h1 span{display:block;width:fit-content;background:linear-gradient(transparent 68%,var(--mark) 68%)}
+header p{max-width:34rem;margin:1.75rem 0;color:var(--soft);font-size:1.25rem}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);padding:.7rem 1.4rem;border-radius:6px;text-decoration:none;font-weight:700;margin-right:1rem}
+section{border-top:2px solid var(--line);padding:3rem 0}
+h2{font-size:2rem;margin-bottom:1.25rem}
+h3{font-size:1.3rem}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+.skills li{border:2px solid var(--line);border-radius:99px;padding:.25rem .9rem}
+article{padding:1.25rem 0;border-bottom:1px solid var(--line)}
+article p{color:var(--soft)}
+footer{padding:2rem 0;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1><span>Meghna</span><span>Shendge</span></h1>
+  <!-- EDIT: your role and one-line introduction -->
+  <p>Student and aspiring developer who enjoys building simple, useful things for the web.</p>
+  <a class="btn" href="#projects">See my projects</a>
+  <!-- EDIT: your GitHub username -->
+  <a href="https://github.com/your-username">GitHub profile</a>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <!-- EDIT: education, interests, goals -->
+  <p>I am studying [your course] at [your college]. I am interested in [your interests] and I am looking for [internships or jobs].</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <!-- EDIT: keep only skills you have -->
+  <ul class="skills">
+    <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Git and GitHub</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <!-- EDIT: replace with your real projects and links -->
+  <article>
+    <h3>Project one</h3>
+    <p>What it does, what you used, and what you learned.</p>
+    <a href="https://github.com/your-username/project-one">View code</a>
+  </article>
+  <article>
+    <h3>Project two</h3>
+    <p>What it does, what you used, and what you learned.</p>
+    <a href="https://github.com/your-username/project-two">View code</a>
+  </article>
+  <article>
+    <h3>Project three</h3>
+    <p>What it does, what you used, and what you learned.</p>
+    <a href="https://github.com/your-username/project-three">View code</a>
+  </article>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <!-- EDIT: your email and LinkedIn -->
+  <p>Email me at <a href="mailto:your.email@example.com">your.email@example.com</a> or connect on <a href="https://linkedin.com/in/your-profile">LinkedIn</a>.</p>
+</section>
+
+<footer>© 2026 Meghna Shendge</footer>
+</div>
+</body>
+</html>
